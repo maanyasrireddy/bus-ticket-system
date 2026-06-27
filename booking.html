@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seat Booking</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">🚌 Parivahan</div>
+</nav>
+
+<div class="booking-page">
+
+    <div class="booking-overlay">
+
+        <h1>Bus Ticket Reservation</h1>
+
+        <div class="booking-container">
+
+            <!-- Passenger Form -->
+            <div class="passenger-form">
+
+                <h2>Passenger Details</h2>
+
+                <input
+                    type="text"
+                    id="passengerName"
+                    placeholder="Passenger Name"
+                >
+
+                <input
+                    type="number"
+                    id="passengerAge"
+                    placeholder="Age"
+                >
+
+                <select id="gender">
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+
+            </div>
+
+            <!-- Seat Layout -->
+            <div class="seat-section">
+
+                <h2>Select Your Seat</h2>
+
+                <div class="seat-layout">
+
+                    <div class="seat">A1</div>
+                    <div class="seat">A2</div>
+                    <div class="seat booked">A3</div>
+                    <div class="seat">A4</div>
+
+                    <div class="seat">B1</div>
+                    <div class="seat booked">B2</div>
+                    <div class="seat">B3</div>
+                    <div class="seat">B4</div>
+
+                    <div class="seat">C1</div>
+                    <div class="seat">C2</div>
+                    <div class="seat">C3</div>
+                    <div class="seat booked">C4</div>
+
+                    <div class="seat">D1</div>
+                    <div class="seat">D2</div>
+                    <div class="seat">D3</div>
+                    <div class="seat">D4</div>
+
+                </div>
+
+            </div>
+
+            <!-- Legend -->
+            <div class="legend">
+
+                <h3>Seat Status</h3>
+
+                <p>
+                    <span class="legend-box available"></span>
+                    Available
+                </p>
+
+                <p>
+                    <span class="legend-box booked-color"></span>
+                    Booked
+                </p>
+
+                <p>
+                    <span class="legend-box selected-color"></span>
+                    Selected
+                </p>
+
+                <h3 id="selectedSeat">
+                    Selected Seat: None
+                </h3>
+
+                <div style="margin-top:20px;">
+                    <h3 id="selectedBus"></h3>
+                    <h3 id="selectedFare"></h3>
+                </div>
+
+                <button
+                    id="bookBtn"
+                    class="payment-btn">
+                    Proceed To Payment
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="booking.js"></script>
+
+</body>
+</html>

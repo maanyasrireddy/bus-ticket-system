@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Buses</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        🚌 Parivahan
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="admin.html">Admin</a></li>
+    </ul>
+
+</nav>
+
+<div class="search-banner">
+
+    <img src="images/bus3.jpg" alt="Bus">
+
+</div>
+
+<div class="form-container">
+
+    <h2>Search Bus</h2>
+
+    <input
+    type="text"
+    id="from"
+    placeholder="From">
+
+    <input
+    type="text"
+    id="to"
+    placeholder="To">
+
+    <input
+    type="date"
+    id="journeyDate">
+
+    <button onclick="searchBus()">
+        Search Bus
+    </button>
+
+</div>
+
+<div id="results"></div>
+
+<script src="search.js"></script>
+
+</body>
+</html>

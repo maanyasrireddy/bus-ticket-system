@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">🚌 Parivahan</div>
+</nav>
+
+<div class="payment-page">
+
+    <div class="payment-card">
+
+        <h1>Payment Details</h1>
+
+        <img
+        src="images/bus2.jpg"
+        alt="Bus"
+        class="payment-image">
+
+        <form id="paymentForm">
+
+            <input
+            type="text"
+            placeholder="Card Holder Name"
+            required>
+
+            <input
+            type="text"
+            placeholder="Card Number"
+            maxlength="16"
+            required>
+
+            <input
+            type="month"
+            required>
+
+            <input
+            type="password"
+            placeholder="CVV"
+            maxlength="3"
+            required>
+
+            <button type="submit">
+                Pay Now
+            </button>
+
+        </form>
+
+        <div id="ticketBox" class="ticket-box" style="display:none;">
+
+            <h2>🎫 Ticket Confirmed</h2>
+
+            <p>
+                <strong>Booking ID:</strong>
+                <span id="bookingId"></span>
+            </p>
+
+            <p>
+                <strong>Bus:</strong>
+                <span id="busName"></span>
+            </p>
+
+            <p>
+                <strong>Seat:</strong>
+                <span id="seatNumber"></span>
+            </p>
+
+            <p>
+                <strong>Status:</strong>
+                Confirmed
+            </p>
+
+            <p>
+                <strong>Amount Paid:</strong>
+                <span id="fareAmount"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="payment.js"></script>
+
+</body>
+</html>
